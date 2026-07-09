@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+
+    <!--font poppins-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!--font logo / raleway-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <div class="left-navbar">
+            <div class="logo">intropro</div>
+        </div>
+
+        <div class="right-navbar">
+            <div class="container-template">
+                <p><a href="list_page.html" >Template</a></p>
+            </div>
+
+            <div class="container-like">
+                <span class="icon-park-solid--like"></span>
+                <p>Favorit</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-vid">
+        <div class="vidio-template">
+            <video width="700" controls class="vidioTemplate">
+                <source src="{{ url_for('static', filename='videos/' + video_filename) }}" type="video/mp4">
+            </video>
+
+
+            <div class="down-vid">
+                <div class="left-downvid">
+                    <p><b>Blue and blue-preview</b></p>
+                </div>
+
+                <div class="right-downvid">
+                    <span class="material-symbols--timer-rounded"></span>
+                    <p> 3 second</p>      
+                </div>
+            </div>
+        </div>
+
+
+        <form action="/render" method="post" class="form-input">
+            <input type="hidden" name="template_id" value="{{ template_id }}">
+
+            <div class="input-text">
+                <p> Teks Intro</p>
+                <input type="text" id="input-text" name="text" placeholder="Masukan text" required>
+            </div>
+            
+            <div class="input-color">
+                <p> Choose one For color</p>
+
+                <div class="form-color">
+                    <input type="color"  id="plate-color"  name="color" value="#ff0000">
+                    <input type="text" name="text-color" placeholder="Input color" id="text-color">
+                </div>
+            </div>
+
+            <div class="button-makevid">
+                <button type="submit"><a>start make video </a></button>
+            </div>
+        </form>
+    </div>
+
+    
+
+
+   
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

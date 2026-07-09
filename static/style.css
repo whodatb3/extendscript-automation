@@ -1,0 +1,364 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #F2F2F2;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.navbar{
+    border-bottom: 1px solid #B3B3B3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    z-index: 2000;
+}
+
+.logo{
+    color: #3161D0;
+    font-size: 30px;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    margin-left: 31px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.right-navbar{
+    display: none;
+    width: 300px;
+    align-items: center;
+    margin-right: 31px;
+    gap: 10px;
+}
+
+.container-template{
+    font-size: 20px;
+    font-weight: bold;
+    color: #3161D0;
+}
+
+.container-like{
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    gap: 19px;
+    font-weight: bold;
+    color: #3161D0;
+    background-color: #D0E1FF;
+}
+
+.container-like span{
+    margin-left: 10px;
+}
+
+.section-1{
+    margin-top: 110px;
+    border-radius: 7px;
+    width: 90%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, #c7e7f8 0%, #e3ccf9 100%);
+}
+
+.text-section1 h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.text-section1 p{
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+.button-start button{
+    width: 210px;
+    height: 60px;
+    background-color: #07273D;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.button-start button:hover{
+    background-color: black;
+    cursor: pointer;
+
+}
+
+/* styling untuk vidioDetail.html*/
+
+
+video{
+  
+    border-radius: 9px  ;
+}
+
+.container-vid{
+    border: 1px solid #b2b2b2b2;
+    border-radius: 7px;
+    margin-top: 110px;
+    height: 600px;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding-left: 40px;
+    padding-right: 40px;
+    justify-content: space-around;
+}
+
+.down-vid{
+    display: flex;
+    justify-content: space-between;
+}
+
+.right-downvid{
+    display: flex;
+    width: 300px;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+}
+
+
+
+.button-makevid button{
+    width: 98%;
+    height: 60px;
+    background-color: #1D6CE2;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 200px;
+    border: none;
+}
+
+.button-makevid button:hover{
+    background-color: #1650A7;
+}
+
+
+.form-input{
+    border: 1px solid #b2b2b2b2;
+    height: 500px;
+    width: 480px;
+    padding-left: 10px;
+    
+}
+
+
+
+.form-input p{
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#input-text{
+    top: 0px;
+}
+
+
+.input-text input{
+    width: 93%;
+    height: 35px;
+    border-radius: 7px;
+    padding-left: 20px;  
+    
+}
+
+.input-color p{
+    margin-bottom: 0px;
+}
+
+.form-color{
+    margin-bottom: 10px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    top: 0px;
+}
+
+.form-color input {
+    width: 45%;
+    height: 40px;
+    border-radius: 7px;
+}
+
+#plate-color{
+    border: none;
+}
+
+#text-color{
+   padding-left: 20px;
+}
+
+.container-download{
+    border: 1px solid #b2b2b2b2;
+    border-radius: 7px;
+    margin-top: 110px;
+    height: 600px;
+    width: 90%;
+    text-align: center;
+    
+    background-color: white;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.button-Download button{
+    width: 80%;
+    height: 60px;
+    background-color: #1D6CE2;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 50px;
+    border: none;
+}
+
+/* styling untuk listpage.html*/
+.content-page{
+    display: flex;
+
+    align-items: center;
+    flex-direction: column;
+    width: 90%;
+    height: 500px;
+    margin-top: 90px;
+}
+
+
+
+.chose-theme{
+    font-weight: bold;
+    font-size: 40px;
+    color: #8585ff; 
+}
+
+.button-theme{
+    border: 1px solid #828282;
+    width: 200px;
+    height: 50px;
+    border-radius: 100px; 
+    font-size: 15px;
+    
+}
+
+.button-theme.active {
+    background-color: #8585ff;
+    color: white;
+}
+
+.main-page{
+    width: 90%;
+    height: 250px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;  
+}
+
+.main-page button{
+    border: none;
+    width: 300px ;
+    height: 200px;
+    background:none;
+    color: #3161D0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.template-vidio:hover {
+  transform: translateY(-5px); /* naik 5px ke atas */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* bayangan agar efek lebih hidup */
+}
+
+.horor-page{
+    width: 90%;
+    height: 250px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    display: none;
+}
+
+.education-page{
+    width: 90%;
+    height: 250px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    display: none;
+}
+
+
+.template-vidio{
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    border-radius: 21px;
+    background-color: #e9daff;
+}
+
+.template-vidio img{
+    width: 280px;
+    height: 150px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+
+
+
+
+/*Icon like*/
+.icon-park-solid--like {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%235F5FFF' stroke='%235F5FFF' stroke-linecap='round' stroke-linejoin='round' stroke-width='4' d='M15 8C8.925 8 4 12.925 4 19c0 11 13 21 20 23.326C31 40 44 30 44 19c0-6.075-4.925-11-11-11c-3.72 0-7.01 1.847-9 4.674A10.99 10.99 0 0 0 15 8'/%3E%3C/svg%3E");
+}
+
+/*icon timer*/  
+.material-symbols--timer-rounded {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M10 3q-.425 0-.712-.288T9 2t.288-.712T10 1h4q.425 0 .713.288T15 2t-.288.713T14 3zm2 11q.425 0 .713-.288T13 13V9q0-.425-.288-.712T12 8t-.712.288T11 9v4q0 .425.288.713T12 14m0 8q-1.85 0-3.488-.712T5.65 19.35t-1.937-2.863T3 13t.713-3.488T5.65 6.65t2.863-1.937T12 4q1.55 0 2.975.5t2.675 1.45l.7-.7q.275-.275.7-.275t.7.275t.275.7t-.275.7l-.7.7Q20 8.6 20.5 10.025T21 13q0 1.85-.713 3.488T18.35 19.35t-2.863 1.938T12 22'/%3E%3C/svg%3E");
+}
